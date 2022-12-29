@@ -14,6 +14,8 @@
 
 ## REFERENCE IMAGE
 
+![automatic 2 0](https://user-images.githubusercontent.com/120257406/209985855-91e8a947-ac12-48c3-8363-5970107ee75b.jpg)
+
 
 
 
