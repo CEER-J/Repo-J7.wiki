@@ -1,4 +1,4 @@
-Welcome to the Repo-J7 wiki!
+# TEAM INTRODUCTION
 |Sr.no|Name|Place|Branch|Hobbies|Photo|
 |_____|____|_____|______|_______|_____|
 |1.|Bhakti|Belgaum|Computer science (AI)|sketching, painting |
