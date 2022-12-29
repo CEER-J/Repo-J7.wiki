@@ -4,7 +4,7 @@ WE NEED A AUTOMATIC CUTTING MACHINE FOR MUNICIPAL CORPORATION FOR CUTTING THE WA
 
 ## Problem definition 1
 
-As there is large amount of waste dumped in the vacant place which is occupying a huge area due to which the municipal corporation is facing problem in find such huge places to dump waste and they are in a need of automatic cutting machine which can cut the waste very precisely  so that there is no requirement of huge places to dump the waste.
+As there is large amount of waste dumped in the vacant place which is occupying a huge area due to which the municipal corporation is facing problem in finding such huge places to dump waste and they are in a need of automatic cutting machine which can cut the waste very precisely and which is economically friendly ( budget friendly)to use so that there is no requirement of huge places to dump the waste and the waste can also be used as compost(after cutting it precisely).
 
 
 ### 1.1 Questions and Answers
