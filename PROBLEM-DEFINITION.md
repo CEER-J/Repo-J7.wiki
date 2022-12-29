@@ -1,4 +1,0 @@
-AUTOMATIC CUTTING MACHINE
-|SL.NO|DEFINITION|
-|-----|----------|
-|1. (BHAKTI)| 
