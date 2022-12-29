@@ -4,9 +4,23 @@ WE NEED A AUTOMATIC CUTTING MACHINE FOR MUNICIPAL CORPORATION FOR CUTTING THE WA
 
 ## Problem definition 1
 
-As there is large amount of waste dumped in the vacant place which is occupying a huge area due to which the municipal corporation is facing problem in find such huge places to dump waste and they are in a need of automatic cutting machine which can cut the waste very precisely  so that there is no requirement of huge places to dump the waste
+As there is large amount of waste dumped in the vacant place which is occupying a huge area due to which the municipal corporation is facing problem in find such huge places to dump waste and they are in a need of automatic cutting machine which can cut the waste very precisely  so that there is no requirement of huge places to dump the waste.
 
+
+### 1.1 Questions and Answers
 |S.NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTIONS|CONSTRAINTS|
 |----------|---------|-----------|----------|----------|----------|
-|1|What do you want?|We want a automatic cutting machine|
-|2|
+|1|What do you want?|We want a automatic cutting machine |yes|      |        |
+|2|Why should we use the cutting machine?|It used in cutting of the waste |yes|         |           | 
+|3|What should be the speed of machine?|The speed should higher than the ordinary one(which is not automatic)|yes|           |           |
+|4|What should be the power comsumption of the machine?||It should consume low power(less than 1800watt)|         |           |  yes        | 
+|5|What should be the budget for manufacturing it?|It should be range within a price of 3000-3500 rupes|         |           |  yes     |  
+|6|What should be the time duration for the usage of machine?|It should be able to work for minimum of 6hrs|          |         |  yes  |
+|7|What should be the capactiy of the machine?|It should be minimum of 5kg|       |             |     yes    |
+|8|What should be the role of the machine in composting?|It should be able to convert the wet waste into compost|        |  yes  |        |
+|9|What other feature should the machine have?|It should be able to differentiate between dry and wet waste|        |  yes  |          | 
+
+## Problem definition 2
+Design a automatic cutting machine for municipal waste cutting. It should be fully automatic and portable.
+It should be light in weight and made of strong materials. It should be safe for environment and cost effective. And less requirement of labours. 
+
