@@ -2,4 +2,5 @@
 |_____|____|_____|______|_______|_____|
 |1.|Bhakti|Belgaum|Computer science (AI)|sketching, painting |<srg image=  width= '80'|
 |2.|Vishakha|Belgaum|EEE| Drawing, dancing|
+![IMG_20221229_133215](https://user-images.githubusercontent.com/120191792/209944814-30f7bee8-dcda-43f4-99b1-469d3568f5c4.jpg)
 |3.|Vivekanand|Belagavi|Computer Science|Playing chess, Football,Noval Reading| 
