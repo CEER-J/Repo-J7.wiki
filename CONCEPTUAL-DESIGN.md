@@ -4,7 +4,7 @@
 |------|---------------|
 |1| It should cut the waste very precisely|
 |2| It should be able to differentiate the dry and the wet waste|
-|3| It should be able to sense the water contain(if any) from the waste|
+|3| It should be able to sense the water content (if any) from the waste|
 |4| It should be able convert the waste into the compost|
 |5|                                                     | 
 
