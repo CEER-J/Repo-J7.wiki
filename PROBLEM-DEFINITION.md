@@ -1,0 +1,3 @@
+AUTOMATIC CUTTING MACHINE
+|SL.NO|DEFINITION|
+|-----|----------|
