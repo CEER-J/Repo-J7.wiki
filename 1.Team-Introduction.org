@@ -1,5 +1,5 @@
 |Sr.no|Name|Place|Branch|Hobbies|Photo|
 |_____|____|_____|______|_______|_____|
-|1.|Bhakti|Belgaum|Computer science (AI)|sketching, painting |
+|1.|Bhakti|Belgaum|Computer science (AI)|sketching, painting |<srg image=  width= '80'|
 |2.|Vishakha|Belgaum|EEE| Drawing, dancing|
 |3.|Vivekanand|Belagavi|Computer Science|Playing chess, Football,Noval Reading| 
