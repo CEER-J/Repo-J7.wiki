@@ -3,4 +3,4 @@
 |1.|Bhakti|Belgaum|Computer science (AI)|sketching, painting |<img src=.  width= '80'|
 |2.|Vishakha|Belgaum|EEE| Drawing, dancing|
 |3.|Vivekanand|Belagavi|Computer Science|Playing chess, Football,Noval Reading| 
-|4.|Dulesh|Banahatti|Computer Science (AI)|Esports,Cricket|[PHOTOS(https://userimages.githubusercontent.com/120615151/210053510-22133a8f-848e-47fe-872d-0255290b0a73.jpg)
+|4.|Dulesh|Banahatti|Computer Science (AI)|Esports,Cricket| <img src="![WhatsApp Image 2022-12-30 at 15 31 31](https://user-images.githubusercontent.com/120615151/210058906-2357edd3-1745-4e9c-8b18-65c22b561cbb.jpg)" width = "80">|
