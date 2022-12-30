@@ -49,7 +49,8 @@ Step 1:Prepare a list of Design Objectives
 |6.|	Machine should be portable|
 |7.|	Machine should be user friendly| 
 
-
+## 2.4 Identifying constraints
+Step2:Prepare a list of design constraints
 |SL NO. | Constraints|
 |--------|------------|
 |1. | The cost must be less than Rs.3000.|
