@@ -25,4 +25,21 @@ Design a automatic cutting machine for municipal waste cutting. It should be ful
 It should be light in weight and made of strong materials. It should be safe for environment and cost effective. And less requirement of labours. 
 
 # 2.2 Basic Survey Requirements
-|SL.NO| Observation from surveys | Reqruirement |
+SL.No.	Observation from Surveys	Requirements
+1.	Machine	It should be Automectic
+2.	Weight	It should be light in weight
+3.	Cost	It Should be feasible and within the budget
+4.	Material	Strong,good in quality and Eco-friendly
+5.	Size	It should be rectangular in size, compact and portable
+6.	Design	It should be Attractive
+2.3 Identifying Clients Objectives
+Step 1:Prepare a list of Design Objectives
+
+SL.NO.	Objectives
+1.	Machine should be fully Automatic
+2.	Machine should be Light in weight
+3.	Machine Should made up of strong and good material
+4.	Machine should be Eco-friendly
+5.	Machine should have multiple Jars for storage
+6.	Machine should be portable
+7.	Machine should be user friendly
