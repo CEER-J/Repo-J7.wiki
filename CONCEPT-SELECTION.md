@@ -26,9 +26,9 @@
 |-----|---------------|----------|---------|--------|----------|----------|
 |1|Safety| 6|  ++| + |
 |2|Ease of use|     9| +|- |
-|3|Portability|7|++| + |
+|3|Portability|7|++| ++ |
 |4|Use of standard parts|6|+|-|
-|5|Maintenance|8|-|
+|5|Maintenance|8|-|0|
 |6|Cost|9|+|+|
 |7|Score(+)| |50|
 |8|Score(-)|  |8|
