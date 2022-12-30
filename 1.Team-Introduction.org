@@ -1,7 +1,7 @@
 |Sr.no|Name|Place|Branch|Hobbies|Photo|
 |_____|____|_____|______|_______|_____|
 |1.|Bhakti|Belgaum|Computer science (AI)|sketching, painting |
-|2.|Vishakha|Belgaum|EEE| Drawing, dancing|<img src = "https://user-images.githubusercontent.com/120191792/210074802-ed221250-d0ff-4830-85c9-596853dcc67f.jpg" width ="80">|
+|2.|Vishakha|Belgaum|EEE| Drawing, dancing|<img src = "https://user-images.githubusercontent.com/120191792/10074802-ed221250-d0ff-4830-85c9-596853dcc67f.jpg" width ="80">|
 
 |3.|Vivekanand|Belagavi|Computer Science|Playing chess, Football,Noval Reading|
 |4.|Dulesh|Banahatti|Computer Science (AI)|Esports,Cricket|
