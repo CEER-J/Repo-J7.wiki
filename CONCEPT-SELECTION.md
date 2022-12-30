@@ -3,11 +3,12 @@
 
 |SL NO|OBJECTIVES|WEIGHTS|
 |------|-------------|----------|
-|1| Safety|     5        |
-|2|Ease of use|    8      |
-|3|Portability|    6      |
+|1| Safety|     6      |
+|2|Ease of use|    9     |
+|3|Portability|    7      |
 |4|Use of standard parts |   6       |
-|5|Cost|    9         |
+|5|Maintenance|8|
+|6|Cost|    9       |
 
 
 
@@ -21,12 +22,14 @@
 
 
 ## PUGH CHART FOR THE ALTERNATIVE DESIGNS
-|SL NO|DESIGN OBJECTIVES|WEIGHTS| Datum |DESIGN 1| DESIGN 2| DESIGN 3| DESIGN 4|
-|-----|---------------|---------|---------|-------|--------|----------|----------|
-|1|Safety|   5           |          |        |        |          |         |
-|2|Ease of use|     8     |        |      |      |       |
-|3|Use of standard parts|6
-|4|Cost|9
-|5|Score(+)|
-|6|Score(-)|
-|7|Total|
+|SL NO|DESIGN OBJECTIVES|WEIGHTAGE |DESIGN 1(BHAKTI)| DESIGN 2| DESIGN 3| DESIGN 4|
+|-----|---------------|----------|---------|--------|----------|----------|
+|1|Safety| 6|  ++|
+|2|Ease of use|     9| +|
+|3|Portability|7|++| 
+|4|Use of standard parts|6|+|
+|5|Maintenance|8|-|
+|6|Cost|9|+|
+|7|Score(+)| |50|
+|8|Score(-)|  |8|
+|9|Total|  |42|
