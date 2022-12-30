@@ -21,7 +21,7 @@
 
 
 ## PUGH CHART FOR THE ALTERNATIVE DESIGNS
-|SL NO|DESIGN OBJECTIVES|WEIGHTS| Datum |DESIGN 1| DESIGN 2| DESIGN 3| DESIGH 4|
+|SL NO|DESIGN OBJECTIVES|WEIGHTS| Datum |DESIGN 1| DESIGN 2| DESIGN 3| DESIGN 4|
 |-----|---------------|---------|---------|-------|--------|----------|----------|
 |1|Safety|   5           |          |        |        |          |         |
 |2|Ease of use|     8     |        |      |      |       |
