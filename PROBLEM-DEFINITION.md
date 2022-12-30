@@ -33,7 +33,7 @@ It should be light in weight and made of strong materials. It should be safe for
 |2.|	Weight|	It should be light in weight|
 |3.|	Cost|	It Should be feasible and within the budget(3000)|
 |4.|	Material|	Strong , good in quality and Eco-friendly|
-|5.|	Size|	It should be rectangular in size, compact and portable|
+|5.|	Size|	It should be  compact and portable|
 |6.|	Design|	It should be Attractive|
 
 ## 2.3 Identifying Clients Objectives
@@ -45,9 +45,8 @@ Step 1:Prepare a list of Design Objectives
 |2.|	Machine should be Light in weight|
 |3.|	Machine Should made up of strong and good material|
 |4.|	Machine should be Eco-friendly|
-|5.|	Machine should have multiple Jars for storage|
-|6.|	Machine should be portable|
-|7.|	Machine should be user friendly| 
+|5.|	Machine should be portable|
+|6.|	Machine should be user friendly| 
 
 ## 2.4 Identifying constraints
 Step2:Prepare a list of design constraints
@@ -59,7 +58,7 @@ Step2:Prepare a list of design constraints
 |4. | The machine should be completed before 3 months.|
 
 ## Problem definition 3
-Design a automated dispensing Machine, which should be fully automatic, portable, light weight, user friendly; And it should be made up of strong and good quality material. It must be Eco friendly . It should not exceed the budget of Rs.3000. It should be capable of 3 kg weight.
+Design a automated cutting Machine, which should be fully automatic, portable, light weight, user friendly; And it should be made up of strong and good quality material. It must be Eco friendly . It should not exceed the budget of Rs.3000. It should be capable of 3 kg weight.
 
  ## 2.5 Establishing the functions
 Step 3: Prepare a list of identified functions.
