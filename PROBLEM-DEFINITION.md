@@ -51,7 +51,7 @@ Step 1:Prepare a list of Design Objectives
 ## 2.4 Identifying constraints
 Step2:Prepare a list of design constraints
 |SL NO. | Constraints|
-|--------|------------|
+|-----------|--------------|
 |1. | The cost must be less than Rs.3000.|
 |2. | It should hold maximum of 3 kg weight|
 |3. | It should be portable|
@@ -64,10 +64,11 @@ Design a automated cutting Machine, which should be fully automatic, portable, l
 Step 3: Prepare a list of identified functions.
 
 |SL NO.	|Functions|
-|1.|	It should be work fully automatic.|
-|2.|	It must include features|
-|3.|	It must be able to cut the waste.|
-|4.|    The need of labour is reduced.|
+|-------|------------------|
+|1.|It should be work fully automatic.|
+|2.|It must include features|
+|3.|It must be able to cut the waste.|
+|4.|The need of labor is reduced.|
 
 Problem definition version 4:-
-Design a automated cutting machine. which should be fully automatic, portable, light weight, user friendly; And it should be made up of strong and good quality material.  It should not exceed the  budget of Rs.3000. It should be of 3 kg weight, the machine should be done in 3 months of time. The machine that we need is must be work fully automatically.
+Design a automated cutting machine. which should be fully automatic, portable, light weight, user friendly; And it should be made up of strong and good quality material.  It should not exceed the  budget of Rs.3000. It should be of 3 kg weight, the machine should be done in 3 months of time. The machine that we need is must be work fully automatically. 
