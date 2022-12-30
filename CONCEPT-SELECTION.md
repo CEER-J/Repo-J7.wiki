@@ -30,6 +30,6 @@
 |4|Use of standard parts|6|+|-|
 |5|Maintenance|8|-|0|
 |6|Cost|9|+|+|
-|7|Score(+)| |50|
-|8|Score(-)|  |8|
-|9|Total|  |42|
+|7|Score(+)| |50|38|
+|8|Score(-)|  |8|6|
+|9|Total|  |42|32|
