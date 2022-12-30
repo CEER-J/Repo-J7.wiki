@@ -60,13 +60,15 @@ Step2:Prepare a list of design constraints
 
 ## Problem definition 3
 Design a automated dispensing Machine, which should be fully automatic, portable, light weight, user friendly; And it should be made up of strong and good quality material. It must be Eco friendly . It should not exceed the budget of Rs.3000. It should be capable of 3 kg weight.
- 2.5 Establishing the functions
+
+ ## 2.5 Establishing the functions
 Step 3: Prepare a list of identified functions.
 
-SL NO.	Functions
-1.	It should be work fully automatic.
-2.	It must identify particular item.
-3.	It must recognize the customer's need
-4.	Machine should be controlled by an App
-Problem definition version 1.3:-
-Design a automated dispensing Machine, which should be fully automatic, portable, light weight, user friendly; And it should be made up of strong and good quality material. It must be Eco friendly and easily controlled by an app. It should not exceed the size of 3ftX3ftX3ft as well as budget of Rs.3000. It should be built in rectangular shape and capable of 3 kg weight, It should be black in color, chargeable and It must placeable at indoors and the machine should be done in 3 months of time. The machine that we need is must be work fully automatically and recognize the customer's need and also it must capable of identifying particular items from multiple jars.
+|SL NO.	|Functions|
+|1.|	It should be work fully automatic.|
+|2.|	It must include features|
+|3.|	It must be able to cut the waste.|
+|4.|    The need of labour is reduced.|
+
+Problem definition version 4:-
+Design a automated cutting machine. which should be fully automatic, portable, light weight, user friendly; And it should be made up of strong and good quality material.  It should not exceed the  budget of Rs.3000. It should be of 3 kg weight, the machine should be done in 3 months of time. The machine that we need is must be work fully automatically.
