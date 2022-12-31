@@ -17,5 +17,5 @@
 |2| Tools for cutting|	Blades|	Knife|	Plastic wire Cutting|	Saw|
 |3|	Outer body of the machine| Metal box| Polythene trash bag| Plastic box|
 |4|	Transport|	Conveyor Belt	|Rotating Motor|	using belt drives|	Wheel System|
-|5|	Indicator|	LED Indication|	Digital Display	|Buzzer|	Speaker|
+|5|	Indicator|	LED Indication|	Digital Display	|Buzzer|
 |6|	Energy|	Battery|	DC motor| Stepper motor| Servo motor|
