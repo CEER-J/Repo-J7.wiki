@@ -22,7 +22,7 @@
 
 
 ## PUGH CHART FOR THE ALTERNATIVE DESIGNS
-|SL NO|DESIGN OBJECTIVES|WEIGHTAGE |DESIGN 1(BHAKTI)| DESIGN 2(VISHAKHA)| DESIGN 3| DESIGN 4|
+|SL NO|DESIGN OBJECTIVES|WEIGHTAGE |DESIGN 1(BHAKTI)| DESIGN 2(VISHAKHA)| DESIGN 3(Vivekanand)| DESIGN 4|
 |-----|---------------|----------|---------|--------|----------|----------|
 |1|Safety| 6|  ++| + |
 |2|Ease of use|     9| +| +  |
