@@ -8,7 +8,7 @@
 |5|Transport|
 |6|Indicator|
 |7|Energy|
-|8|Motors| 
+|8|DC Motors| 
 
 
 ## Morphological Chart 
