@@ -28,5 +28,5 @@
 |SL .NO|SUBSYSTEM|
 |-----|----------|
 |1|Collecting waste unit|
-|2|Sensing unit|
-|3|Cutting unit|
+|2|Senseing function|
+|3|Cutting work|
