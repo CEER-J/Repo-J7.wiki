@@ -54,7 +54,7 @@ Step2:Prepare a list of design constraints
 |SL NO. | Constraints|
 |-----------|--------------|
 |1. | The cost must be less than Rs.3000.|
-|2. | It should hold maximum of 3 kg weight|
+|2. | It should hold maximum of 5kg weight|
 |3. | It should be portable|
 |4. | The machine should be completed before 3 months.|
 
