@@ -13,8 +13,8 @@
 ## Morphological Chart 
 |Sl.no|	Subfunctions|	Means 1|	Means 2|	Means 3	|Means 4|
 |---------|-------------|----------|------------|-------------|--------------|
-|1|Tools for holding|
+|1|Tools for holding |Container| Metal box|
 |2| Tools for cutting|	Blades|	Knife|	Plastic wire Cutting|	Saw|
 |3|	Transport|	Conveyor Belt	|Rotating Motor|	using belt drives|	Wheel System|
 |4|	Indicator|	LED Indication|	Digital Display	|Buzzer|
-|5|	Energy|	Battery|	DC motor| Stepper motor| Servo motor|
+|5|	Energy|	Battery|	DC motor| Solar | Servo motor|
