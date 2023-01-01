@@ -6,7 +6,8 @@
 |3|Outer body of the machine|
 
 
-|4|Transport|
+|4|Transport|<img src ="https://user-images.githubusercontent.com/120367711/210168561-8aaa0f37-f795-4ea6-9ad3-b72b4184ccec.jpg" width ="80">|
+
 |5|Indicator|
 |6|Energy|<img src = "https://user-images.githubusercontent.com/120367711/210168454-a281a34e-effb-41e3-ba29-607fdd0558b7.jpg" width = "80">|
 
