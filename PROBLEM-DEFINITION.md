@@ -41,12 +41,13 @@ Step 1:Prepare a list of Design Objectives
 
 |SL.NO.|	Objectives|
 |------|-----------------|
-|1.|	|Machine should be fully Automatic|
+|1.|Machine should be fully Automatic|
 |2.|	Machine should be Light in weight|
 |3.|	Machine Should made up of strong and good material|
 |4.|	Machine should be Eco-friendly|
 |5.|	Machine should be portable|
-|6.|	Machine should be user friendly| 
+|6.|	Machine should be user friendly|
+|7|Machine should consume less power(low power consumption)|
 
 ## 2.4 Identifying constraints
 Step2:Prepare a list of design constraints
