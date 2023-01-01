@@ -6,8 +6,7 @@
 |2| It should be able to differentiate the dry and the wet waste|
 |3| It should be able to sense the water content (if any) from the waste|
 |4| It should be able convert the waste into the compost|
-|5| It should cut in different shapes.
-|6| It should work in different places.                                            | 
+|5|It should work in different places(climatic  conditions )                                         | 
 
 
 
