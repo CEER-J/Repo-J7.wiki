@@ -29,7 +29,7 @@ It should be light in weight and made of strong materials. It should be safe for
 # 2.2 Basic Survey Requirements
 |SL .No.|	Observation from Surveys|	Requirements|
 |------|-------------------------|----------------|
-|1.|	Machine|	It should be Automatic|
+|1.|	Machine|	It should be Automatic.|
 |2.|	Weight|	It should be light in weight|
 |3.|	Cost|	It Should be feasible and within the budget(3000)|
 |4.|	Material|	Strong , good in quality and Eco-friendly|
