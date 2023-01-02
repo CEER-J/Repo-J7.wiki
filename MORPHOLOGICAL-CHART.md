@@ -9,16 +9,3 @@
 |6|Energy|<img src = "https://user-images.githubusercontent.com/120367711/210168454-a281a34e-effb-41e3-ba29-607fdd0558b7.jpg" width = "80">|<img src = "https://user-images.githubusercontent.com/120615151/210180119-97baf7fe-a1bc-4db0-812d-30d0e913958f.jpg" width ="80">|<img src ="https://user-images.githubusercontent.com/120615151/210180229-0f03ae0d-a6da-4947-a838-8e332e05260d.jpg" width ="80">|
 
 
-## Morphological Chart 
-
-
-|Sl.no|	Subfunctions|	Means 1|	Means 2|	Means 3	|Means 4|
-|---------|-------------|----------|------------|-------------|--------------|
-|1|Tools for holding|
-|2| Tools for cutting|	Blades|	Knife|	Plastic wire Cutting|	Saw|
-![4](h|2| Tools for cutting|	Blades|	Knife|	Plastic wire Cutting|	Saw|
-
-|3|	Outer body of the machine| Metal box| Polythene trash bag| Plastic box|
-|4|	Transport|	Conveyor Belt	|Rotating Motor|	using belt drives|	Wheel System|
-|5|	Indicator|	LED Indication|	Digital Display	|Buzzer|
-|6|	Energy|	Battery|	DC motor| Stepper motor| Servo motor|
