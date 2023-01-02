@@ -71,5 +71,5 @@ Step 3: Prepare a list of identified functions.
 |3.|It must be able to cut the waste.|
 |4.|The need of labor is reduced.|
 
-
+#Problem definition version 4:
 Design a automated cutting machine. which should be fully automatic, portable, light weight, user friendly; And it should be made up of strong and good quality material.  It should not exceed the  budget of Rs.3000. It should be of 3 kg weight, the machine should be done in 3 months of time. The machine that we need is must be work fully automatically. 
