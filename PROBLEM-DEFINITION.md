@@ -16,7 +16,7 @@ As there is large amount of waste dumped in the vacant place which is occupying 
 |4|What should be the power consumption of the machine?|It should consume low power(less than 1800watt)|   |      |           |  yes        | 
 |5|What should be the budget for manufacturing it?|It should be range within a price of 3000-3500 rupes.|         |           |  yes     |  
 |6|What should be the time duration for the usage of machine?|It should be able to work for minimum of 6hrs|          |         |  yes  |
-|7|What should be the capactiy of the machine?|It should be minimum of 5kg|       |             |     yes    |
+|7|What should be the capactiy of the machine?|It should be minimum of 5kg.|       |             |     yes    |
 |8|What should be the role of the machine in composting?|It should be able to convert the wet waste into compost|        |  yes  |        |
 |9|What other feature should the machine have?|It should be able to differentiate between dry and wet waste|        |  yes  |          | 
 |10|What the machine should do when there  is some water content in the waste?|It should  be able to sense the water content||yes||
