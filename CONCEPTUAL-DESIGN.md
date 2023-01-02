@@ -8,7 +8,7 @@
 
 ![IMG_20221230_210503](https://user-images.githubusercontent.com/120191792/210087561-276e4d49-7f5f-41b1-a29f-dba8971d70d2.jpg)
 
-## DESIGN 3 BY Vivekanand:
+## DESIGN 3 by Vivekanand:
 ![IMG_20230102_101812~2](https://user-images.githubusercontent.com/120367711/210195987-b47a0e2b-20d5-4092-9c61-7772c3f27ef3.jpg)
 
 ## DESIGN 4 by Dulesh:
