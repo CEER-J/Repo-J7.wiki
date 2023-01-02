@@ -1,3 +1,5 @@
+Mentor : M. Sadiq A .Pachapuri Sir 
+## Team Introduction 
 |Sr.no|Name|Place|Branch|Hobbies|Photo|
 |------|---|-----|------|-------|-----|
 |1.|Bhakti|Belagavi|Computer Science [AI]|Sketching, painting|<img src= "https://user-images.githubusercontent.com/120191792/210078507-056b9807-be6d-4dac-a8db-e89bc89ce0e4.jpg" width="80">|
