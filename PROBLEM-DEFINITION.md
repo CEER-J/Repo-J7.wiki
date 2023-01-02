@@ -14,7 +14,7 @@ As there is large amount of waste dumped in the vacant place which is occupying 
 |2|Why should we use the cutting machine?|It used in cutting of the waste things. |yes|         |           | 
 |3|What should be the speed of machine?|The speed should higher[40 m/min] than the ordinary one(which is not automatic)|yes|           |           |
 |4|What should be the power consumption of the machine?|It should consume low power(less than 1800watt)|   |      |           |  yes        | 
-|5|What should be the budget for manufacturing it?|It should be range within a price of 3000-3500 rupes.|         |           |  yes     |  
+|5|What should be the budget for manufacturing it?|It should be range within a price of 3000-3500 rupees.|         |           |  yes     |  
 |6|What should be the time duration for the usage of machine?|It should be able to work for minimum of 6hrs|          |         |  yes  |
 |7|What should be the capactiy of the machine?|It should be minimum of 5kg.|       |             |     yes    |
 |8|What should be the role of the machine in composting?|It should be able to convert the wet waste into compost.|        |  yes  |        |
