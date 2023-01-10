@@ -2,16 +2,15 @@
  
 WE NEED A AUTOMATIC CUTTING MACHINE FOR MUNICIPAL CORPORATION FOR CUTTING THE WASTE 
 
-## Problem definition 1
-
-As there is large amount of waste dumped in the vacant place which is occupying a huge area due to which the municipal corporation is facing problem in finding such huge places to dump waste and they are in a need of automatic cutting machine which can cut the waste very precisely and which is economically friendly ( budget friendly)to use so that there is no requirement of huge places to dump the waste and the waste can also be used as compost(after cutting it precisely).
+## Problem definition 
+Design aautomatic cutting machine which can cut the waste very precisely and which is economically friendly ( budget friendly)to use so that there is no requirement of huge places to dump the waste and the waste can also be used as compost(after cutting it precisely).
 
 
 ### 2.1 Questions and Answers
 |S.NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTIONS|CONSTRAINTS|
 |----------|---------|-----------|----------|----------|----------|
 |1|What do you want?|We want a automatic cutting machine |yes|      |        |
-|2|Why should we use the cutting machine?|It used in cutting of the waste things. |yes|         |           | 
+|2|Where the cutting machine is going to be used?|It used in cutting of the waste material |yes|         |           | 
 |3|What should be the speed of machine?|The speed should be higher than the ordinary one(which is not automatic)||   yes        |           |
 |4|What should be the power consumption of the machine?|It should consume low power(less than 1800watt)|   |      |           |yes        | 
 |5|What should be the budget for manufacturing it?|It should be range within a price of 3000-3500 rupees.|         |           |  yes     |  
