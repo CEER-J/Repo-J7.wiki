@@ -3,7 +3,7 @@
 WE NEED A AUTOMATIC CUTTING MACHINE FOR MUNICIPAL CORPORATION FOR CUTTING THE WASTE 
 
 ## Problem definition 
-Design aautomatic cutting machine which can cut the waste very precisely and which is economically friendly ( budget friendly)to use so that there is no requirement of huge places to dump the waste and the waste can also be used as compost(after cutting it precisely).
+Design a automatic cutting machine which can cut the waste very precisely and should be within a range of 3000 rupees and should be portable and lightweight.
 
 
 ### 2.1 Questions and Answers
