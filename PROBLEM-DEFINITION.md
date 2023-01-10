@@ -16,8 +16,8 @@ Design aautomatic cutting machine which can cut the waste very precisely and whi
 |5|What should be the budget for manufacturing it?|It should be range within a price of 3000-3500 rupees.|         |           |  yes     |  
 |6|What should be the time duration for the usage of machine?|It should be able to work for minimum of 6hrs|          |         |  yes  |
 |7|What should be the capactiy of the machine?|It should be minimum of 5kg.|       |             |     yes    |
-|8|What should be the role of the machine in composting?|It should be able to convert the wet waste into compost.|        |  yes  |        |
-|9|What other feature should the machine have?|It should be able to differentiate between dry and wet waste|        |  yes  |          | 
+|8|What should be the role of the machine in composting?|It should be able to convert the wet waste into compost.|        |  yes  |        
+|9|On which type of waste (dry/waste)the machine should work|It should work on dry waste |        |  yes  |          | 
 |10|What the machine should do when there  is some water content in the waste?|It should  be able to sense the water content||yes||
 
 
